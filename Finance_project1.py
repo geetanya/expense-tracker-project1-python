@@ -12,7 +12,7 @@ while True:
 
     choice= int(input("Please Enter Your Choice : "))
 
-#ADD Expense
+#ADD EXPENSE
     if(choice == 1):
         date= input("Kis date par khrcha kiya tha?: ")
         category= input("Kis type ka khrcha kiya? (Food, Travel, Makeup, Books): ")
@@ -29,7 +29,7 @@ while True:
         expensesList.append(expense)
         print(" \n DONE bro. Expense is added succesfully")
 
-# 2. VIEW ALL EXPENSES 
+#2. VIEW ALL EXPENSE
     elif(choice == 2):
         if( len(expensesList)==0 ):
             print("No Expenses Added. Jao pehle khrcha karo. ")
@@ -40,7 +40,7 @@ while True:
                 print(f"Kharcha Number {count} -> {eachKharcha["date"]}, {eachKharcha["category"]}, {eachKharcha["description"]}, {eachKharcha["amount"]} ")
                 count= count+1
 
-# 3. View TOtal Spending 
+#3. VIEW ALL SPENDING
     elif(choice == 3):
         total= 0
         for eachKrcha in expensesList:
